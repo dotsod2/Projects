@@ -1,0 +1,24 @@
+{
+  "results": {
+    "wikitext": {
+      "name": "wikitext",
+      "alias": "wikitext",
+      "sample_len": 62,
+      "word_perplexity,none": 10.524780173423853,
+      "word_perplexity_stderr,none": "N/A",
+      "byte_perplexity,none": 1.552955270742276,
+      "byte_perplexity_stderr,none": "N/A",
+      "bits_per_byte,none": 0.6350162768548857,
+      "bits_per_byte_stderr,none": "N/A"
+    },
+    "arc_challenge": {
+      "name": "arc_challenge",
+      "alias": "arc_challenge",
+      "sample_len": 1172,
+      "acc,none": 0.591296928327645,
+      "acc_stderr,none": 0.014365750345427006,
+      "acc_norm,none": 0.6117747440273038,
+      "acc_norm_stderr,none": 0.014241614207414044
+    }
+  }
+}
