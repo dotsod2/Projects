@@ -29,7 +29,7 @@ headers = [
 
 rows = [
     {
-        "metric": ("Static Weight VRAM", "Model footprint at rest"),
+        "metric": ("Peak Allocated VRAM", "Model footprint at rest"),
         "fp16": ("~7.26 GB", "Baseline", "normal"),
         "int8": ("~3.90 GB", "-46% reduction", "normal"),
         "nf4": ("~2.41 GB", "-67% reduction", "win_nf4"),
@@ -37,17 +37,17 @@ rows = [
     },
     {
         "metric": ("Single-Stream Decode", "Batch size = 1 latency"),
-        "fp16": ("Fastest", "Native Tensor Cores", "win_fp16"),
+        "fp16": ("Moderate", "Native Tensor Cores", "normal"),
         "int8": ("Slowest", "Outlier routing penalty", "normal"),
-        "nf4": ("Moderate", "On-the-fly dequant", "normal"),
-        "winner": ("FP16", C_FP16),
+        "nf4": ("Fastest", "On-the-fly dequant", "win_nf4"),
+        "winner": ("INT4 (NF4)", C_NF4),
     },
     {
         "metric": ("Energy per Token", "Efficiency (J / token)"),
-        "fp16": ("Low", "Short decode duration", "win_fp16"),
+        "fp16": ("Low", "Short decode duration", "normal"),
         "int8": ("Highest", "Latency-driven draw", "normal"),
         "nf4": ("Competitive", "Low power + fast dequant", "win_nf4"),
-        "winner": ("FP16 / NF4", C_INT8),
+        "winner": ("INT4 (NF4)", C_NF4),
     },
     {
         "metric": ("16K Context Headroom", "Remaining of 16.0 GB"),
